@@ -1,4 +1,4 @@
-# figures plus the novel analysis methods
+Accompanying code for Patel & Higley (2026) "Multiquantal transmission enhances synaptic gain and reliability in vivo"
 
 Needs MATLAB (tested on R2022a) and the Statistics and Machine Learning Toolbox.
 
